@@ -1,0 +1,29 @@
+{
+  "Header": {
+    "api": "API",
+    "pricing": "Preise",
+    "privacy": "Datenschutz",
+    "login": "Anmelden",
+    "language": "DE"
+  },
+  "HomePage": {
+    "title": "Der einfachste Weg, Ihre PDFs zu komprimieren",
+    "subtitle": "Schnell, sicher und privat. Dateien bleiben immer auf Ihrem Gerät.",
+    "fileUploadTitle": "Ziehen Sie Ihre PDF-Datei hierher",
+    "fileUploadSubtitle": "oder klicken Sie, um eine Datei auszuwählen",
+    "selectPdfButton": "PDF auswählen",
+    "selectAnotherFileButton": "Andere Datei auswählen",
+    "fileSelected": "Datei ausgewählt. Bereit zum Komprimieren.",
+    "compressionSettingsTitle": "Komprimierungseinstellungen",
+    "compressionLevelLight": "Leicht",
+    "compressionLevelStandard": "Standard",
+    "compressionLevelStrong": "Stark",
+    "imageQuality": "Bildqualität",
+    "resolution": "Auflösung (DPI)",
+    "useAiSettings": "KI-Einstellungen für natürliche Sprache verwenden",
+    "aiPlaceholder": "z.B. Komprimieren Sie diese Abschlussarbeit für eine Schulabgabe, sie muss unter 5 MB groß sein.",
+    "compressButton": "PDF komprimieren",
+    "compressingButton": "Komprimiere...",
+    "privacyMessage": "Die gesamte Verarbeitung erfolgt auf Ihrem lokalen Gerät."
+  }
+}
