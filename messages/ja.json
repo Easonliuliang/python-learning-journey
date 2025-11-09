@@ -1,0 +1,29 @@
+{
+  "Header": {
+    "api": "API",
+    "pricing": "価格",
+    "privacy": "プライバシー",
+    "login": "ログイン",
+    "language": "日"
+  },
+  "HomePage": {
+    "title": "PDFを圧縮する最も簡単な方法",
+    "subtitle": "高速、安全、プライベート。ファイルは常にデバイスに残ります。",
+    "fileUploadTitle": "ここにPDFファイルをドラッグアンドドロップしてください",
+    "fileUploadSubtitle": "またはクリックしてファイルを選択",
+    "selectPdfButton": "PDFを選択",
+    "selectAnotherFileButton": "別のファイルを選択",
+    "fileSelected": "ファイルが選択されました。圧縮の準備ができました。",
+    "compressionSettingsTitle": "圧縮設定",
+    "compressionLevelLight": "ライト",
+    "compressionLevelStandard": "標準",
+    "compressionLevelStrong": "強力",
+    "imageQuality": "画質",
+    "resolution": "解像度 (DPI)",
+    "useAiSettings": "AI自然言語設定を使用",
+    "aiPlaceholder": "例：この論文を学校に提出するために圧縮してください。5MB未満である必要があります。",
+    "compressButton": "PDFを圧縮",
+    "compressingButton": "圧縮中...",
+    "privacyMessage": "すべての処理はローカルデバイスで行われます。"
+  }
+}

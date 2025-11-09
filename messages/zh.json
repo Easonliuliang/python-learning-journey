@@ -1,0 +1,29 @@
+{
+  "Header": {
+    "api": "API",
+    "pricing": "价格",
+    "privacy": "隐私",
+    "login": "登录",
+    "language": "中"
+  },
+  "HomePage": {
+    "title": "最简单的PDF压缩方式",
+    "subtitle": "快速、安全、私密。文件始终保留在您的浏览器中。",
+    "fileUploadTitle": "将您的PDF文件拖放到此处",
+    "fileUploadSubtitle": "或点击选择文件",
+    "selectPdfButton": "选择PDF",
+    "selectAnotherFileButton": "选择其他文件",
+    "fileSelected": "文件已选择，准备压缩。",
+    "compressionSettingsTitle": "压缩设置",
+    "compressionLevelLight": "轻度",
+    "compressionLevelStandard": "标准",
+    "compressionLevelStrong": "强力",
+    "imageQuality": "图像质量",
+    "resolution": "分辨率 (DPI)",
+    "useAiSettings": "使用AI自然语言设置",
+    "aiPlaceholder": "例如: 帮我把这个论文压缩一下，准备提交给学校系统，他们要求小于 5MB。",
+    "compressButton": "压缩PDF",
+    "compressingButton": "压缩中...",
+    "privacyMessage": "所有处理都在您的本地设备上完成。"
+  }
+}
